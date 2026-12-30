@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 type: software
 title: "Seven planes in complex five-space: finite geometry checks"
-version: "1.0.0"
+version: "1.0.1"
+license: MIT
 date-released: "2026-12-30"
 repository-code: "https://github.com/AbhinavNigam123/seven-planes"
 message: "Please cite this release for the code and my preprint at https://hexagonmath.org/2612.12356v1 for the mathematical results."

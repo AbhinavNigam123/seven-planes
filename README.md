@@ -66,3 +66,7 @@ The enumeration checks the finite incidence and distance claims. The reduction f
 ## Research and verification
 
 I directed this investigation and requested separate derivations and adversarial checks. I used OpenAI Codex extensively, with GPT-6.3 Astra selected for the manuscript work. AI systems contributed the construction, mathematical arguments, proof development, code, tests and writing. I make no claim of independent human verification or a complete formal proof.
+
+## License
+
+I release the code and accompanying documentation under the [MIT License](LICENSE), including the code in v1.0.0. The linked preprint retains its existing terms.
