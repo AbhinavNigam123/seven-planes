@@ -1,0 +1,16 @@
+First full-rank quartet: (0, 0, 0, 1) (0, 1, 0, 0) (0, 1, 1, 1) (1, 1, 0, 1)
+A (0, 1, 0, 2)
+B (0, 1, 1, 2)
+C (1, 1, 1, 1)
+D (1, 1, 2, 1)
+E (1, 2, 0, 1)
+F (1, 2, 1, 2)
+G (1, 2, 2, 1)
+H (1, 2, 2, 2)
+Completions: ACD ACH ADF AFH BCD BCE BDG BEG CEH DFG EGH FGH
+
+Compatible quartets: 9450
+Quartets by full rank and number of extensions [((False, 0), 90), ((False, 6), 2880), ((True, 8), 6480)]
+all 6480 full-rank links have 8 vertices, 18 edges, 12 triangles
+unordered distances per link [(1, 18), (2, 28), (3, 20)]
+unordered distances across all full-rank links [(1, 116640), (2, 181440), (3, 129600)]

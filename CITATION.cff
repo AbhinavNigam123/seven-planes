@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: "Seven planes in complex five-space: finite geometry checks"
+version: "1.0.0"
+date-released: "2026-12-30"
+repository-code: "https://github.com/AbhinavNigam123/seven-planes"
+message: "Please cite this release for the code and my preprint at https://hexagonmath.org/2612.12356v1 for the mathematical results."
+authors:
+  - family-names: "Nigam"
+    given-names: "Abhinav"
+    orcid: "https://orcid.org/0009-0001-2329-6356"
+abstract: "A complete enumeration of compatible quartets and shortest exchange paths in the forty-point model."
